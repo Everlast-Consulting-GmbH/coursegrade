@@ -1,0 +1,51 @@
+{
+  "$comment": "Vorlage. Der Skill coursegrade-setup erzeugt daraus course.config.json. Solange course.config.json fehlt, gilt das Repo als frischer Klon.",
+  "course": {
+    "name": "Name des Kurses",
+    "audience": "Wen der Kurs anspricht, ein Satz",
+    "language": "de",
+    "platform": "Wo der Kurs ausgeliefert wird, zum Beispiel Memberspot, Teachable, eigene Seite"
+  },
+  "frame": {
+    "topbarLeft": "deine-domain.de",
+    "topbarBadge": "Kursinterner Inhalt",
+    "footer": "© Deine Firma. Alle Rechte vorbehalten."
+  },
+  "design": {
+    "mode": "dark",
+    "tokens": {
+      "brand": "#E8C468",
+      "brandLight": "#FFF3D0",
+      "brandRgb": "232,196,104",
+      "dark": "#0a0a0f",
+      "darkCard": "#111118",
+      "darkSurface": "#16161f",
+      "darkBorder": "#1e1e2a",
+      "text": "#e0e0e8",
+      "textMuted": "#8888a0",
+      "green": "#70FAA0",
+      "blue": "#70B8FA",
+      "red": "#FA7070",
+      "orange": "#FAB870",
+      "violet": "#B18AFA"
+    },
+    "fonts": {
+      "display": "JetBrains Mono",
+      "body": "Inter",
+      "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Inter:wght@300..900&family=JetBrains+Mono:wght@300..800&display=swap"
+    },
+    "containerWidth": 960
+  },
+  "video": {
+    "styleBlock": "Low poly 3D animation, flat shaded faceted polygons, hard polygon edges, matte deep black background, charcoal and dark grey materials, single warm golden yellow key light and glowing golden yellow accents, faceless minimal low poly human figures, clean three quarter camera, locked camera with very slow subtle motion, soft volumetric light, cinematic depth of field, seamless loop, no text, no letters, no logos, no watermarks, no captions",
+    "tool": "Nicht festgelegt. Jedes Text-zu-Video-Modell, das 5 Sekunden in 720p und 16:9 liefert."
+  },
+  "modules": [
+    {
+      "number": 1,
+      "title": "Titel des ersten Moduls aus der Outline",
+      "slug": "1-erstes-modul",
+      "submodules": []
+    }
+  ]
+}

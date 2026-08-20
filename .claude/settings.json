@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/html-qa.py\"",
+            "timeout": 180,
+            "statusMessage": "Lektions-QA prüft die HTML"
+          }
+        ]
+      }
+    ]
+  },
+  "permissions": {
+    "allow": [
+      "Bash(ls *)",
+      "Bash(cat *)",
+      "Bash(grep *)",
+      "Bash(rg *)",
+      "Bash(find *)",
+      "Bash(mkdir *)",
+      "Bash(python3 *)",
+      "Bash(git log *)",
+      "Bash(git diff *)",
+      "Bash(git status*)",
+      "Bash(git show *)",
+      "Bash(git branch*)",
+      "Bash(./.claude/references/qa-umbruch.sh *)",
+      "Bash(./.claude/references/qa-visual.sh *)",
+      "Bash(./scripts/serve.sh *)"
+    ],
+    "deny": [
+      "Bash(git push *--force*)",
+      "Bash(git push --force*)",
+      "Bash(git push -f *)",
+      "Bash(rm -rf /*)"
+    ]
+  }
+}
